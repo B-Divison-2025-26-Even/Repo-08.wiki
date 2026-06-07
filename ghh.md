@@ -1,1 +1,0 @@
-![alt](https://github.com/B-Divison-2025-26-Even/Repo-08/blob/main/WhatsApp%20Image%202026-03-12%20at%208.43.56%20AM.jpeg)
